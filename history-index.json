@@ -1,5 +1,20 @@
 [
   {
+    "cycle_id": "039d9fa6-1a11-4576-bf90-a17b08ca500e",
+    "date": "2026-12-01T07:43:31.288116+00:00",
+    "counts": {
+      "auto_ru": 27,
+      "avito": 31
+    },
+    "placement_coverage": {
+      "auto_ru": false,
+      "avito": true
+    },
+    "finding_count": 94,
+    "sha256": "af4535033609d61f681239cfc8ffa474051cdf944a3c6d0ec7fe29cb5c0949f3",
+    "href": "history/039d9fa6-1a11-4576-bf90-a17b08ca500e/index.html"
+  },
+  {
     "cycle_id": "b6b63fc7-f7f2-4bf4-9d1c-5c8ff8b3e137",
     "date": "2026-11-30T09:15:50.309154+00:00",
     "counts": {
