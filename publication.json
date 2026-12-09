@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "scope": "public-vehicle-dashboard",
-  "cycle_id": "5bc52791-9c3e-4784-a340-4eed61ff3454",
-  "scan_at_utc": "2026-12-08T07:48:03.062724+00:00",
+  "cycle_id": "e9eae5d3-b51f-4443-8d37-5676e632f418",
+  "scan_at_utc": "2026-12-09T07:39:55.614390+00:00",
   "incomplete_checks": [
-    "\u041f\u043e\u0438\u0441\u043a\u043e\u0432\u044b\u0435 \u0444\u0438\u043b\u044c\u0442\u0440\u044b \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u044b: 16 \u0438\u0437 19.",
+    "\u041f\u043e\u0438\u0441\u043a\u043e\u0432\u044b\u0435 \u0444\u0438\u043b\u044c\u0442\u0440\u044b \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u044b: 15 \u0438\u0437 19.",
     "\u041d\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043e: Avito \u2014 Mercedes-Maybach S-\u041a\u043b\u0430\u0441\u0441 \u2014 \u043d\u043e\u0432\u044b\u0435. \u041f\u043e\u0437\u0438\u0446\u0438\u0438 \u043f\u043e \u044d\u0442\u043e\u043c\u0443 \u0444\u0438\u043b\u044c\u0442\u0440\u0443 \u043d\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b.",
+    "\u041d\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043e: Avito \u2014 Maextro S800 \u2014 \u043d\u043e\u0432\u044b\u0435. \u041f\u043e\u0437\u0438\u0446\u0438\u0438 \u043f\u043e \u044d\u0442\u043e\u043c\u0443 \u0444\u0438\u043b\u044c\u0442\u0440\u0443 \u043d\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b.",
     "\u041d\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043e: Avito \u2014 Land Rover Range Rover \u2014 \u043d\u043e\u0432\u044b\u0435. \u041f\u043e\u0437\u0438\u0446\u0438\u0438 \u043f\u043e \u044d\u0442\u043e\u043c\u0443 \u0444\u0438\u043b\u044c\u0442\u0440\u0443 \u043d\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b.",
-    "\u041d\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043e: Avito \u2014 Hongqi HQ9 \u2014 \u043d\u043e\u0432\u044b\u0435. \u041f\u043e\u0437\u0438\u0446\u0438\u0438 \u043f\u043e \u044d\u0442\u043e\u043c\u0443 \u0444\u0438\u043b\u044c\u0442\u0440\u0443 \u043d\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b.",
-    "Avito: \u043a\u0430\u0442\u0430\u043b\u043e\u0433 \u043f\u0440\u043e\u0447\u0438\u0442\u0430\u043d, \u043d\u043e \u0441\u043e\u043f\u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043a\u0430\u0440\u0442\u043e\u0447\u0435\u043a \u043f\u043e unique_id \u043d\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043e."
+    "\u041d\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043e: Avito \u2014 Hongqi HQ9 \u2014 \u043d\u043e\u0432\u044b\u0435. \u041f\u043e\u0437\u0438\u0446\u0438\u0438 \u043f\u043e \u044d\u0442\u043e\u043c\u0443 \u0444\u0438\u043b\u044c\u0442\u0440\u0443 \u043d\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b."
   ],
-  "published_at_utc": "2026-12-08T07:48:08.547954+00:00",
+  "published_at_utc": "2026-12-09T07:40:05.767040+00:00",
   "read_only": true,
   "contains_vehicle_details": true,
   "live_updates": false,
@@ -883,6 +883,17 @@
     "history/e3e5c25d-f47b-4e7f-b26d-75f43006b76e/static/monitoring.js": "b4de93401f39d7f5dee3cd3fc95fc1506ee575fcca44247f79b8e8367f57b4c1",
     "history/e3e5c25d-f47b-4e7f-b26d-75f43006b76e/static/navigation-responsive.css": "58a8f08ba933f6291f4c69dfba7c29574226c5892685d2c4765929540ac8d984",
     "history/e3e5c25d-f47b-4e7f-b26d-75f43006b76e/static/shared.css": "79c3a25cfb4f7371e15f51d56b7b9b2b93896d7e1f2b6849dec561b241495213",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/index.html": "63553169df0c250e3e348b5ab89ab7fb2f8ac4bc12432b9bad909efa88736e10",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/a1-logo.png": "87d69af5c1faa2bd0c1e8c3351c2b752e30cad97c093d48c5c97147f7b989557",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/app.css": "7b65b34ddbdfa67e6c2be04b7c2f079ca14a3bee1ee002f1791e5e04532c3f19",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/fonts/Inter-LICENSE.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/fonts/InterVariable.woff2": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/monitoring-header.css": "392cf88d6e920ad567dbcf772993c1ae92c0f86ea184a067e915fd8b319c54ce",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/monitoring-theme.css": "68280a1a54d39b8a847626eb8fe3947982b3875dc24a778c3645d995a6a458eb",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/monitoring.css": "4ac02a8a6a304d73256ff24f00885e0df345e4c239764833245f42a0b52d97f9",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/monitoring.js": "a005bbf8aff69556f1ee61a0ccbae45f9e4bd33a6653c57ce96fa750959767ee",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/navigation-responsive.css": "58a8f08ba933f6291f4c69dfba7c29574226c5892685d2c4765929540ac8d984",
+    "history/e9eae5d3-b51f-4443-8d37-5676e632f418/static/shared.css": "79c3a25cfb4f7371e15f51d56b7b9b2b93896d7e1f2b6849dec561b241495213",
     "history/ec9f65a6-f538-4863-8a0c-b53cf160fb62/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "history/ec9f65a6-f538-4863-8a0c-b53cf160fb62/index.html": "17f31bb98aba8d8d7640d79e6d67e3dab81567ce784af5aca3e6a330f3fb22e1",
     "history/ec9f65a6-f538-4863-8a0c-b53cf160fb62/static/a1-logo.png": "87d69af5c1faa2bd0c1e8c3351c2b752e30cad97c093d48c5c97147f7b989557",
@@ -907,9 +918,9 @@
     "history/ef6338df-2512-49c7-a80e-80a43bd82d88/static/monitoring.js": "a005bbf8aff69556f1ee61a0ccbae45f9e4bd33a6653c57ce96fa750959767ee",
     "history/ef6338df-2512-49c7-a80e-80a43bd82d88/static/navigation-responsive.css": "58a8f08ba933f6291f4c69dfba7c29574226c5892685d2c4765929540ac8d984",
     "history/ef6338df-2512-49c7-a80e-80a43bd82d88/static/shared.css": "79c3a25cfb4f7371e15f51d56b7b9b2b93896d7e1f2b6849dec561b241495213",
-    "history-index.json": "c2e107e2891adea5d68a09e85e04305e8f0a0e5f31f98b429fe43b9c640a668a",
-    "history.html": "8f133dbef995b1a47d1c889f05946b1812cd5729a86c83d8aa0620c5094131e9",
-    "index.html": "7ca4563a78877269c0ac2ee0f1789e25cca09893e83ee278988d54626245eccd",
+    "history-index.json": "0355a1cd355c7d3fae2288f0c159a29befbfd0fb2acb1cc1a143f7861ee4a1fc",
+    "history.html": "28786f355b2aa807d26c6e6c9e9d26699b7b7de356c12bc88d32f4317c2f0511",
+    "index.html": "577c44e5f1a6c4b53a8f11f10f84a115a6839be9ba7777d6d8ff6ff6357cd793",
     "static/a1-logo.png": "87d69af5c1faa2bd0c1e8c3351c2b752e30cad97c093d48c5c97147f7b989557",
     "static/app.css": "7b65b34ddbdfa67e6c2be04b7c2f079ca14a3bee1ee002f1791e5e04532c3f19",
     "static/fonts/Inter-LICENSE.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
@@ -922,9 +933,9 @@
     "static/shared.css": "79c3a25cfb4f7371e15f51d56b7b9b2b93896d7e1f2b6849dec561b241495213"
   },
   "history": {
-    "reports": 76,
+    "reports": 77,
     "unavailable_reports": 12,
-    "activity_rows": 73,
+    "activity_rows": 74,
     "day_basis": "distinct_UTC_observation_dates"
   }
 }
